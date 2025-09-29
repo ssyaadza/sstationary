@@ -1,0 +1,319 @@
+<html>
+<head>
+    <title>STATIONARY</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4; /* abu muda */
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Banner translasi ke samping */
+        header {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            background: #000;
+            position: relative;
+        }
+        .banner-slide {
+            display: flex;
+            width: calc(100% * 6);
+            height: 100%;
+            animation: slideHorizontal 12s linear infinite;
+        }
+        .banner-slide img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        @keyframes slideHorizontal {
+            0%   { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* Judul */
+        .judul {
+            margin: 25px 0 10px 0;
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            letter-spacing: 1px;
+        }
+
+        /* Subjudul singkat */
+        .subjudul {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #444;
+            height: 50px;
+            line-height: 50px;
+            width: 100%;
+            margin: auto;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav ul li a {
+            color: white;
+            padding: 0 20px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s, color 0.3s;
+        }
+        nav ul li a:hover {
+            background: #666;
+            color: #f1f1f1;
+        }
+
+        /* Submenu */
+        nav ul li ul {
+            display: none;
+            position: absolute;
+            top: 50px;
+            left: 0;
+            background: #555;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+        nav ul li:hover ul {
+            display: block;
+        }
+        nav ul li ul li a {
+            padding: 10px 15px;
+            white-space: nowrap;
+        }
+        nav ul li ul li a:hover {
+            background: #777;
+        }
+
+        /* Konten tengah */
+        main {
+            padding: 40px;
+            background-color: #fff;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            margin-top: 20px;
+            padding: 15px;
+            background: #222;
+            color: #fff;
+        }
+
+        /* SLIDER PRODUK */
+        .slider-container {
+            position: relative;
+            width: 75%;
+            margin: 40px auto;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            background: #fff;
+        }
+        .slider {
+            display: flex;
+            transition: transform 0.6s ease-in-out;
+        }
+        .slide {
+            min-width: 100%;
+            flex-shrink: 0;
+            padding: 15px;
+            text-align: center;
+        }
+        .slide img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .slide p {
+            margin-top: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+        }
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.6);
+            color: white;
+            border: none;
+            padding: 12px 15px;
+            cursor: pointer;
+            border-radius: 50%;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        .prev { left: 15px; }
+        .next { right: 15px; }
+        .prev:hover, .next:hover {
+            background: rgba(0,0,0,0.8);
+        }
+
+        /* Deskripsi teks */
+        .deskripsi {
+            max-width: 700px;
+            margin: 0 auto 25px auto;
+            font-size: 17px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <div class="banner-slide">
+            <img src="bannerprofil.jpg" alt="Banner 1">
+            <img src="banner2.jpg" alt="Banner 2">
+            <img src="banner3.jpg" alt="Banner 3">
+            <img src="bannerprofil.jpg" alt="Banner 1">
+            <img src="banner2.jpg" alt="Banner 2">
+            <img src="banner3.jpg" alt="Banner 3">
+        </div>
+    </header>
+
+    <!-- Judul -->
+    <div class="judul">.:: 💡𓂃 WELC D'STATIONARY HELLOUP! 👀 ︵⁺.</div>
+    <div class="subjudul">Welcome aboard 🚀 — tempat stationery paling vibes buat kamu!</div>
+
+    <!-- Menu -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mibtra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+            <li>
+                <a href="#">Review ▾</a>
+                <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="fotovid.html">Foto & Video Review</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Deskripsi -->
+    <div class="deskripsi">
+        <p>Selamat datang di <span class="highlight">D'STATIONARY</span>! ✨</p>
+        <p>Kami hadir sebagai <b>spot edukatif</b> buat stationery keren dan affordable. Dari pulpen halus sampai planner estetik, semua ada biar belajar & kerja kamu makin produktif!</p>
+        <p>Stationery bukan cuma alat tulis, tapi juga <b>penambah mood</b>. Yuk, bikin belajar & nulis makin seru dengan produk kami.</p>
+        <ul style="list-style: none; padding: 0; margin-top: 15px; font-size: 16px; color:#444;">
+            <li>📒 Banyak pilihan, harga ramah</li>
+            <li>🎨 Desain estetik, selalu ngasih vibes positif</li>
+            <li>🚚 Ready stock & kirim cepat</li>
+        </ul>
+        <p style="margin-top:15px;">👉 Cari stationery favoritmu sekarang & rasain bedanya! ✨</p>
+    </div>
+
+    <hr color="red" size="3">
+
+    <!-- Slider Produk -->
+    <h2 style="color:#333; margin-top:40px;">✨ Product Highlight ✨</h2>
+    <div class="slider-container">
+        <div class="slider" id="slider">
+            <div class="slide">
+                <img src="produk1.jpg" alt="Produk 1">
+                <p>🖊 Smooth Pen</p>
+            </div>
+            <div class="slide">
+                <img src="produk2.jpg" alt="Produk 2">
+                <p>📒 Aesthetic Notebook</p>
+            </div>
+            <div class="slide">
+                <img src="produk3.jpg" alt="Produk 3">
+                <p>📂 Organizer Box</p>
+            </div>
+            <div class="slide">
+                <img src="produk4.jpg" alt="Produk 4">
+                <p>✂ Cute Essentials</p>
+            </div>
+            <div class="slide">
+                <img src="produk5.jpg" alt="Produk 5">
+                <p>💻 Digital Planner</p>
+            </div>
+        </div>
+        <button class="prev" onclick="prevSlide()">❮</button>
+        <button class="next" onclick="nextSlide()">❯</button>
+    </div>
+
+    <!-- Foto -->
+    <h2 style="color:red;">📌 Stationary Gallery</h2>
+    <p style="font-size:16px; color:black;">Beberapa poster biar makin semangat belajar & berkarya 👇</p>
+        
+    <img src="poster1.jpg" alt="Poster 1" width="400" height="250" style="margin:10px; border:3px solid red; border-radius:10px;">
+    <img src="poster2.jpg" alt="Poster 2" width="400" height="250" style="margin:10px; border:3px solid red; border-radius:10px;">
+    <img src="poster3.jpg" alt="Poster 3" width="400" height="250" style="margin:10px; border:3px solid red; border-radius:10px;">
+        
+    <br><br>
+        
+    <div style="background-color:red; color:white; padding:10px; border-radius:8px; font-weight:bold;">
+        Footer Info D'STATIONARY
+    </div>
+
+    <script>
+    let currentIndex = 0;
+    const slider = document.getElementById("slider");
+    const totalSlides = document.querySelectorAll(".slide").length;
+
+    function showSlide(index) {
+        if (index >= totalSlides) currentIndex = 0;
+        else if (index < 0) currentIndex = totalSlides - 1;
+        else currentIndex = index;
+        slider.style.transform = `translateX(${-currentIndex * 100}%)`;
+    }
+
+    function nextSlide() { showSlide(currentIndex + 1); }
+    function prevSlide() { showSlide(currentIndex - 1); }
+    </script>
+</body>
+</html>

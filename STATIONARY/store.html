@@ -1,0 +1,155 @@
+<html>
+<head>
+    <title>STATIONARY</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4; /* abu muda */
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Banner */
+        header {
+            background-image: url("banner.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: banner;
+            height: 250px;
+        }
+
+        /* Judul di bawah banner */
+        .judul {
+            margin: 20px 0;
+            font-size: 26px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #444; /* abu gelap */
+            height: 50px;
+            line-height: 50px;
+            width: 100%;
+            margin: auto;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex; /* menu ke samping */
+            justify-content: center;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav ul li a {
+            color: white;
+            padding: 0 20px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s, color 0.3s;
+        }
+        nav ul li a:hover {
+            background: #666;
+            color: #f1f1f1;
+        }
+
+        /* Submenu */
+        nav ul li ul {
+            display: none;
+            position: absolute;
+            top: 50px;
+            left: 0;
+            background: #555;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+        nav ul li:hover ul {
+            display: block;
+        }
+        nav ul li ul li a {
+            padding: 10px 15px;
+            white-space: nowrap;
+        }
+        nav ul li ul li a:hover {
+            background: #777;
+        }
+
+        /* Konten tengah */
+        main {
+            padding: 40px;
+            background-color: #fff;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            margin-top: 20px;
+            padding: 15px;
+            background: #222;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header></header>
+
+    <!-- Judul di bawah banner -->
+    <div class="judul">.:: 💡𓂃 Welcome To Our Store 👀 ︵⁺.</div>
+
+    <!-- Menu -->
+    <nav>
+        <ul>
+            <li><a href="store.html">Home</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li>
+                <a href="#">Produk ▾</a>
+                <ul>
+                    <li><a href="alattulis.html">✍️ Writing Stuff</a></li>
+                    <li><a href="booknotebook.html">📒 Books & Paper</a></li>
+                    <li><a href="storagebox.html">📂 Stay Organized</a></li>
+                    <li><a href="dll.html">✂️ Lil Essentials</a></li>
+                    <li><a href="yap.html">📦 Storage & Box</a></li>
+                    <li><a href="digital.html">💻 Digital Stationery</a></li>
+                </ul>
+            </li>
+            <li><a href="mitra.html">Mibtra/Agen</a></li>
+            <li><a href="service.html">Service Center</a></li>
+	    <li>
+             <a href="#">Review ▾</a>
+             <ul>
+                    <li><a href="testimoni.html">Testimoni</a></li>
+                    <li><a href="kritiksaran.html">Kritik & Saran</a></li>
+                    <li><a href="fotovid.html">Foto & Video Review</a></li>
+             </ul>
+
+            <li><a href="kontak.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Konten -->
+    <main>
+        <p>Selamat datang 🎉</p>
+        <p>Klik menu di atas untuk membuka halaman yang berbeda. Semua link di atas adalah internal link.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 STATIONARY</p>
+    </footer>
+</body>
+</html>
